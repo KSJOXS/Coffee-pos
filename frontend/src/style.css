@@ -1,0 +1,44 @@
+/* 1. Import Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@300;400;700;900&display=swap');
+
+/* 2. Tailwind Directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 3. Global Reset & Fix Blur Error */
+:root {
+    font-family: 'Noto Sans Lao', sans-serif;
+    line-height: 1.5;
+    background-color: #f1f5f9;
+}
+
+html,
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    overflow: hidden;
+    /* ປ້ອງກັນ Scroll ຊ້ອນກັນ */
+    display: block !important;
+    /* ຢຸດການໃຊ້ Grid ທີ່ມາຈາກ Vite */
+}
+
+#app {
+    width: 100% !important;
+    height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: none !important;
+    /* ລຶບຂອບ 1280px ທີ່ເຮັດໃຫ້ໜ້າຈໍບໍ່ເຕັມ */
+    display: block !important;
+    text-align: left;
+}
+
+/* ປ້ອງກັນ Overlay ທີ່ບໍ່ໄດ້ຕັ້ງໃຈ */
+.v-overlay,
+.modal-backdrop {
+    filter: none !important;
+    backdrop-filter: none !important;
+}
